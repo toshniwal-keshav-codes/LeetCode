@@ -18,6 +18,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Matrix
@@ -52,6 +53,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Indexed Tree
 |  |
@@ -67,6 +69,7 @@
 | [0319-bulb-switcher](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Sorting
 |  |
@@ -85,4 +88,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0319-bulb-switcher) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->

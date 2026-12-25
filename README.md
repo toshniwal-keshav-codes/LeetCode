@@ -7,6 +7,7 @@
 | ------- |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1375-number-of-times-binary-string-is-prefix-aligned](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/1375-number-of-times-binary-string-is-prefix-aligned) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |

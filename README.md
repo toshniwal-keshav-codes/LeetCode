@@ -12,6 +12,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3842-toggle-light-bulbs](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3842-toggle-light-bulbs) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Dynamic Programming
 |  |
@@ -79,6 +80,7 @@
 | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3842-toggle-light-bulbs](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -99,4 +101,12 @@
 |  |
 | ------- |
 | [0848-shifting-letters](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0848-shifting-letters) |
+## Hash Table
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3842-toggle-light-bulbs) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->

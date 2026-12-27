@@ -33,6 +33,7 @@
 | ------- |
 | [0848-shifting-letters](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0848-shifting-letters) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3894-traffic-signal-color](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Graph Theory
 |  |
@@ -75,6 +76,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0672-bulb-switcher-ii](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -109,4 +111,5 @@
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->

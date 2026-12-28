@@ -14,6 +14,7 @@
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3842-toggle-light-bulbs](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3842-toggle-light-bulbs) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3882-minimum-xor-path-in-a-grid) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -103,6 +104,7 @@
 |  |
 | ------- |
 | [0848-shifting-letters](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0848-shifting-letters) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |

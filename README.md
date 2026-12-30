@@ -10,6 +10,7 @@
 | [0848-shifting-letters](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0848-shifting-letters) |
 | [1375-number-of-times-binary-string-is-prefix-aligned](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/1375-number-of-times-binary-string-is-prefix-aligned) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3842-toggle-light-bulbs](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3842-toggle-light-bulbs) |
@@ -33,6 +34,7 @@
 |  |
 | ------- |
 | [0848-shifting-letters](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0848-shifting-letters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3894-traffic-signal-color](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -108,10 +110,15 @@
 ## Hash Table
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Simulation
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3894-traffic-signal-color) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->

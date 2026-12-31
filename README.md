@@ -7,6 +7,7 @@
 | ------- |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0518-coin-change-ii](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0518-coin-change-ii) |
 | [0848-shifting-letters](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0848-shifting-letters) |
 | [1375-number-of-times-binary-string-is-prefix-aligned](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/1375-number-of-times-binary-string-is-prefix-aligned) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -19,6 +20,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0518-coin-change-ii](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0518-coin-change-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Bit Manipulation
 |  |
@@ -122,4 +124,12 @@
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0518-coin-change-ii) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0518-coin-change-ii) |
 <!---LeetCode Topics End-->

@@ -132,4 +132,12 @@
 |  |
 | ------- |
 | [0518-coin-change-ii](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0518-coin-change-ii) |
+## Backtracking
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0052-n-queens-ii) |
+## Algorithm X
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->

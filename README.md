@@ -97,6 +97,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0278-first-bad-version) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Brainteaser
 |  |
@@ -143,4 +144,8 @@
 | ------- |
 | [0051-n-queens](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0052-n-queens-ii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->

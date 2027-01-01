@@ -6,6 +6,7 @@
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0051-n-queens) |
+| [0322-coin-change](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0322-coin-change) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0518-coin-change-ii](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0518-coin-change-ii) |
@@ -22,6 +23,7 @@
 |  |
 | ------- |
 | [0072-edit-distance](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0072-edit-distance) |
+| [0322-coin-change](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0518-coin-change-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Bit Manipulation
@@ -108,6 +110,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0322-coin-change) |
 | [0672-bulb-switcher-ii](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0672-bulb-switcher-ii) |
 ## Prefix Sum
 |  |
@@ -131,10 +134,12 @@
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0518-coin-change-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0518-coin-change-ii) |
 ## Backtracking
 |  |

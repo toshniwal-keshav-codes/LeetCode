@@ -41,6 +41,7 @@
 | ------- |
 | [0072-edit-distance](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0072-edit-distance) |
 | [0848-shifting-letters](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/0848-shifting-letters) |
+| [1796-second-largest-digit-in-a-string](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3894-traffic-signal-color](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3894-traffic-signal-color) |
@@ -120,6 +121,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/toshniwal-keshav-codes/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Simulation
